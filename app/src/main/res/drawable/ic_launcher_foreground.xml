@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bell shape centered in the 108x108 adaptive icon safe zone (center 66x66) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28
+            C44,28 36,36 36,46
+            L36,56
+            L30,64
+            L30,66
+            L78,66
+            L78,64
+            L72,56
+            L72,46
+            C72,36 64,28 54,28z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,68
+            C48,72 50.7,75 54,75
+            C57.3,75 60,72 60,68
+            L48,68z" />
+</vector>
